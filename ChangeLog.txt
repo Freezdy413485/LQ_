@@ -1,0 +1,144 @@
+Changelog:
+
+<====Thanks to Original Project====>
+Movement for player and bot (Completed)
+Player and bot costumes (Completed)
+Blank-Shop (Completed)
+Simple cooldown variables (Completed)
+Bot: Thane (Completed)
+Player: Flo (Completed)
+Healing cube (Completed)
+HP bars (Completed)
+Joystick for mobile (Completed)
+Not in order broadcasts (Completed)
+Using "When {letters} key pressed" functions (Completed)
+HP: 250 (Player)
+HP: 1000 (Bot)
+Create skills 1, 2, 3 of Flo (Completed)
+<====Some in these are in original project====>
+
+Changing blocks to fix some bugs about pressing keys
+Ordered broadcasts (Completed)
+FPS bar (Completed)
+Sword for player costume (Completed)
+HP: 10,000 for bot and player (Completed)
+More backdrops (Menu, Shop, Map, etc.) (Completed)
+Bot AI upgrade (Completed)
+Improved bot damage (Completed)
+Bug fixes (Movement, Skills, Control mode, etc.) (Completed)
+Remove change controller button (Completed)
+Main tower for healing in PC/Mobile player (Completed)
+Heal button in mobile controller (Completed)
+Menu (Completed)
+"How To Play" button (Completed)
+Shop equipment (Completed)
+Controller options (Completed)
+Respawn system after 5s (Completed)
+Kill streak (Completed)
+Damage system for shop items (Completed)
+Vampirism system for shop items (Completed)
+Cooldown system for shop items (Completed)
+Fully functional shop (Completed)
+Fix mobile controller button (Completed)
+Making Thane stun when touching Flo's flowers (Completed)
+Winning (Completed)
+MVP (Completed)
+Match timer (Completed)
+Increase match timer to 200s (Completed)
+Respawn time depends on match time (Completed)
+Taking damage per seconds if standing in enemy's tower (Completed)
+Fixing bugs (Completed)
+Changing shop button into in-match shop (Completed)
+Decreasing the stun time to 3s (Completed)
+Making cooldown time 0 in skill 1 and 2 when pressing and collecting all the flowers (Completed)
+Activating ultimate skill (3) grants invulnerability for 5s (Completed)
+Set Thane and Flo to level 1 HP: 3658, 3205 (Completed)
+Changing effect of skill 1 and 2 (Completed)
+Add invulnerability effect for skill 3 (Completed)
+Make tower deal damage to the character (Completed)
+Improve Thane's Movement (Completed)
+Set Coin to 0, after starting match (Completed)
+Fixing bugs about respawning system, kill-streak notification system (Completed)
+Creating Coins display variable to avoid a directly modifying coin situation (Completed)
+Fixing Bugs (Completed)
+Improving Thane's movementI (Completed)
+After been killed by Thane, no longer decrease coins (Completed)
+After killed Thane, add around 145 to 195 coins (Completed)
+Adding blank Settings (Completed)
+Changing old HP bar to a Smoother HP bar (Completed)
+Changing Default HP to be more realistic as the original game: (Completed)
+ +Flo: 3205
+ +Thane: 3658
+Changing heal-btn in phone controlling mode, make it heal character according to the level (Defualt: 300Hp, +50 per level) (Completed)
+Defualt level of both character: 1 (Completed)
+Fixed value(200) for adding coins after killed Thane (Completed)
+Fixing bug about skill cooldown variables' display (Completed)
+Fixing bug about new  HP Bars display (Completed)
+Fixing bug about decreasing HP Flo, Thane (Take damages) (Completed)
+Increasing the size of Joystick, comfortable to mobile user (Completed)
+Arranging broadcast blocks and removed unnecessary blocks to lower the assets and make fixing bugs and viewing easier (Completed)
+Fixing bugs about display HP Bar when respawn to avoid game performance lost
+(Pushing the clone of HP Bar to 300) (Completed)
+Commenting all blocks for easier fixing and viewing process (Completed)
+Extending match time to 500 (Completed)
+Creating features of: (Completed)
+ -Skill 1:
+  +Touching any flowers add 100 HP.
+  +Press Skill 1 + Space (base-atk, need to touch Thane) recover 100 HP.
+  +Touching all flowers at the same time, then reset Skill 1.
+-Skill 2: 
+  +Touching any flowers and press space at the same time (base-atk) reset Skill 2.
+  +Refresh Skill 2 when touching any flowers.
+Improving the Respawn system to completely handle both Flo, Thane diying at the same time (Completed))
+
+*Fixing the joystick, and other button can't be press in the same time.(Major, affect mobile user gameplay experience) (COMPLETED) <TurboWarp Mod used, no longer be compatible to upload to Scratch>
+
+Fixing display of skills cooldown variables (Completed)
+Set screen size bigger (Completed, 640x360, just found :)), *waste of time arranging sprites in default size ) 
+ +Arrange those sprites to correct the position of them (Completed)
+Refactor the cooldown system (Completed)
+Refactor the HP system (Completed)
+Refactor the respawn system (Completed)
+
+*[Refactor-Arc] Refactor the game system to be scalable and maintainence (Semi-Completed)
+  +Aiming: 1v1
+
+TODO:
+Add Agent selector and other supporting items for ingame combat
+Add 3 supporting items using ingame ("Biến về", "Hồi máu", and 1 user-chosen item)
+Refactor and combine some number visble needed to one system/custom block for better maintaience
+Fixing handler of make stuning when Thane touching any flowers (Found nothing ;) )
+Making the HP of Flo, Thane are increased per level
+Making the damages of skills, base atk of Flo, Thane are increased per level  
+Fixing if Flo touching Thane or opposite side,  decrease Thane's HP
+Creating passive skill for Flo, Thanes
+Making base damages of all increases per level
+/Fixing the respawn system about not showing number
+/Fixing the cooldown system about not showing the current cooldown variable
+ +Same solution: Number system (not created yet)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Future things:
+(TEMPORARY) Disabled the damages when stand nearby or touch the opponent tower for Flo, Thane
+ =>Re-enable need bigger map like in real game and also camera non-lock and some better coding skills which I don't have anything yet
+
+Fixing variables when displaying in MVP, Endgame backdrops (Mis-Handle of showing and hidding) (Planing to remove or change existing code)
+
+Fixing the handller of invulnerability (Skill 3) to make actually invulnerability to {Agent, maybe Flo} (just give it simple and blank because of no skils from other agent yet)
+ +More agents :))
+
+Multiplayer (Beta, just think of it): guess only support 1v1
